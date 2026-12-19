@@ -1,7 +1,5 @@
 package bank
-
 import "fmt"
-
 type BankAccount struct {
 	AccountNumber string
 	HolderName    string
@@ -12,7 +10,6 @@ func (b *BankAccount) Deposit(amount float64) error {
 	if amount <= 0 {
 		return fmt.Errorf("amount must be greater than zero")
 	}
-
 	b.Balance += amount
 
 	transaction := fmt.Sprintf("Deposited: %.2f", amount)
@@ -24,16 +21,13 @@ func (b *BankAccount) Withdraw(amount float64) error {
 	if amount <= 0 {
 		return fmt.Errorf("amount must be greater than zero")
 	}
-
 	if amount > b.Balance {
 		return fmt.Errorf("not enough money")
 	}
-
-	b.Balance -= amount
+	b.balance -= amount
 
 	transaction := fmt.Sprintf("Withdrawn: %.2f", amount)
 	b.Transactions = append(b.Transactions, transaction)
-
 	return nil
 }
 func (b *BankAccount) GetBalance() float64 {
