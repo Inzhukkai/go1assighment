@@ -17,7 +17,7 @@ The Library program allows users to:
 Example:
 ```text
 Choose: 1
-=== Library Menu ===
+Library Menu
 ```
 
 ## Exercise 2 - Shapes
@@ -67,7 +67,7 @@ It allows users to:
 
 Example:
 ```text
-=== Bank Menu ===
+Bank Menu 
 1. Deposit
 2. Withdraw
 3. Balance
@@ -82,6 +82,3 @@ Example:
 - Git
 - GitHub
 - gpt
-=======
-# go1assighment
->>>>>>> b601a2fb7b34f63656de785d0079014c6cbc1af3
