@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Assignment 1 - Go Basics
 
@@ -83,3 +84,6 @@ Example:
 - Git
 - GitHub
 - gpt
+=======
+# go1assighment
+>>>>>>> b601a2fb7b34f63656de785d0079014c6cbc1af3
