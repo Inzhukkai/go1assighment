@@ -3,15 +3,16 @@ package main
 import (
 	"fmt"
 
+	"github.com/Inzhukkai/assignment1/company"
 	"github.com/Inzhukkai/assignment1/library"
 	"github.com/Inzhukkai/assignment1/shapes"
 )
 
 func main() {
 	for {
-		fmt.Println("\n=== Assignment 1 ===")
 		fmt.Println("1. Library")
 		fmt.Println("2. Shapes")
+		fmt.Println("3. Company")
 		fmt.Println("0. Exit")
 
 		fmt.Print("Choose: ")
@@ -25,6 +26,27 @@ func main() {
 
 		case "2":
 			shapes.PrintShapes()
+
+		case "3":
+			c := company.NewCompany()
+
+			employee1 := company.FullTimeEmployee{
+				ID:            1,
+				Name:          "Anna",
+				MonthlySalary: 300000,
+			}
+
+			employee2 := company.PartTimeEmployee{
+				ID:          2,
+				Name:        "Alex",
+				HourlyRate:  2000,
+				HoursWorked: 40,
+			}
+
+			c.AddEmployee(1, employee1)
+			c.AddEmployee(2, employee2)
+
+			c.ListEmployees()
 
 		case "0":
 			fmt.Println("Goodbye!")
