@@ -1,14 +1,11 @@
 package bank
-
 import "fmt"
-
 func RunMenu() {
 	account := BankAccount{
 		AccountNumber: "12345",
 		HolderName:    "Anna",
 		Balance:       1000,
 	}
-
 	for {
 		fmt.Println("\n=== Bank Menu ===")
 		fmt.Println("1. Deposit")
@@ -36,7 +33,6 @@ func RunMenu() {
 			} else {
 				fmt.Println("Money deposited successfully!")
 			}
-
 		case "2":
 			var amount float64
 
@@ -50,7 +46,6 @@ func RunMenu() {
 			} else {
 				fmt.Println("Money withdrawn successfully!")
 			}
-
 		case "3":
 			fmt.Println("Current balance:", account.GetBalance())
 
