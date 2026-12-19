@@ -3,6 +3,7 @@ package main
 import (
 	"fmt"
 
+	"github.com/Inzhukkai/assignment1/bank"
 	"github.com/Inzhukkai/assignment1/company"
 	"github.com/Inzhukkai/assignment1/library"
 	"github.com/Inzhukkai/assignment1/shapes"
@@ -10,9 +11,11 @@ import (
 
 func main() {
 	for {
+		fmt.Println("\n=== Assignment 1 ===")
 		fmt.Println("1. Library")
 		fmt.Println("2. Shapes")
 		fmt.Println("3. Company")
+		fmt.Println("4. Bank")
 		fmt.Println("0. Exit")
 
 		fmt.Print("Choose: ")
@@ -47,6 +50,9 @@ func main() {
 			c.AddEmployee(2, employee2)
 
 			c.ListEmployees()
+
+		case "4":
+			bank.RunMenu()
 
 		case "0":
 			fmt.Println("Goodbye!")
