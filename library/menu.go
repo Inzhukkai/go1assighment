@@ -1,15 +1,12 @@
 package library
-
 import (
 	"bufio"
 	"fmt"
 	"os"
 )
-
 func RunMenu() {
 	library := NewLibrary()
 	scanner := bufio.NewScanner(os.Stdin)
-
 	for {
 		fmt.Println("\n=== Library ===")
 		fmt.Println("1. Add book")
